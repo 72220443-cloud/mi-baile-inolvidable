@@ -1,0 +1,572 @@
+
+/* =================================
+   CONFIGURACION GENERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: #fceef3;
+}
+
+
+/* =================================
+   FONDO SNOOPY
+================================= */
+
+.capa-fondo {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image: url("fondo.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.capa-fondo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.22);
+}
+
+
+/* =================================
+   PANTALLA INICIAL
+================================= */
+
+.pantalla-inicio {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    background: rgba(255, 240, 246, 0.94);
+    backdrop-filter: blur(8px);
+    transition: opacity 0.9s ease;
+}
+
+.inicio-contenido {
+    width: 100%;
+    max-width: 500px;
+    padding: 40px 22px;
+    background: rgba(255, 255, 255, 0.85);
+    border: 2px solid white;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px #c77e9b33;
+}
+
+.inicio-contenido h1 {
+    color: #a65e7e;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: clamp(30px, 6vw, 43px);
+    margin-bottom: 25px;
+}
+
+.texto-inicio {
+    color: #bd7595;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.corazon {
+    border: none;
+    background: transparent;
+    color: #ee719c;
+    font-size: 95px;
+    cursor: pointer;
+    line-height: 1.3;
+    animation: latido 1s infinite;
+    text-shadow: 0 5px 15px #ed91b477;
+}
+
+.corazon:hover {
+    color: #d94d82;
+}
+
+.corazon:disabled {
+    cursor: default;
+}
+
+
+/* =================================
+   OCULTAR PAGINA
+================================= */
+
+.oculto {
+    display: none !important;
+}
+
+
+/* =================================
+   PAGINA PRINCIPAL
+================================= */
+
+.pagina-principal {
+    position: relative;
+    min-height: 100vh;
+    padding: 40px 15px 60px;
+}
+
+.contenido-principal {
+    position: relative;
+    z-index: 2;
+    width: 95%;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 40px 30px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.84);
+    backdrop-filter: blur(9px);
+    border: 2px solid rgba(255, 255, 255, 0.9);
+    border-radius: 25px;
+    box-shadow: 0 10px 40px rgba(65, 105, 125, 0.18);
+}
+
+
+/* =================================
+   TITULOS
+================================= */
+
+.subtitulo {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #6797a9;
+    margin-bottom: 18px;
+}
+
+.contenido-principal > h1 {
+    color: #547e91;
+    font-size: clamp(27px, 5vw, 42px);
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.descripcion {
+    color: #5c7480;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.decoracion {
+    color: #e78aab;
+    font-size: 27px;
+    margin: 25px 0;
+    animation: flotar 3s infinite ease-in-out;
+}
+
+
+/* =================================
+   SECCIONES
+================================= */
+
+.seccion-recuerdos {
+    position: relative;
+    scroll-margin-top: 25px;
+    width: 100%;
+    margin: 35px auto 0;
+    padding: 30px;
+    border-radius: 22px;
+    background: rgba(255, 248, 251, 0.94);
+    backdrop-filter: blur(8px);
+    text-align: center;
+    color: #a65e7e;
+    box-shadow: 0 8px 30px #536b7a25;
+    border: 1px solid #ffffff;
+}
+
+.seccion-recuerdos h2 {
+    color: #a65e7e;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.seccion-recuerdos > p {
+    margin: 15px 0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.icono-grande {
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+.etiqueta {
+    color: #c184a0;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+
+/* =================================
+   GALERIA DESLIZABLE
+================================= */
+
+.galeria-principal {
+    margin-top: 25px;
+    overflow: hidden;
+}
+
+.texto-galeria {
+    color: #a65e7e;
+}
+
+.carrusel-fotos {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 15px 5px 22px;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scrollbar-color: #e9a0ba #fceaf1;
+}
+
+.carrusel-fotos img {
+    flex: 0 0 82%;
+    width: 82%;
+    height: 390px;
+    object-fit: cover;
+    border: 9px solid white;
+    border-bottom: 25px solid white;
+    border-radius: 5px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+    scroll-snap-align: center;
+    transition: transform 0.3s ease;
+}
+
+.carrusel-fotos img:hover {
+    transform: scale(1.02);
+}
+
+.indicacion-deslizar {
+    color: #bd7595;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+
+/* =================================
+   MENU
+================================= */
+
+.menu-recuerdos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.tarjeta-menu {
+    text-decoration: none;
+    width: 145px;
+    min-height: 115px;
+    border: 1px solid #f4c5d7;
+    border-radius: 18px;
+    background: #fff8fc;
+    color: #bd7595;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.tarjeta-menu:hover {
+    transform: translateY(-8px) rotate(-2deg);
+    background: #ffe8f1;
+    box-shadow: 0 8px 20px #e9a6be55;
+}
+
+.icono-menu {
+    font-size: 35px;
+}
+
+
+/* =================================
+   CARTA
+================================= */
+
+.papel-carta {
+    background: #fff0f5;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px dashed #e8a5bd;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.papel-carta p {
+    white-space: pre-line;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    line-height: 2;
+    color: #925b75;
+}
+
+.firma-carta {
+    margin-top: 22px;
+    font-family: cursive;
+    font-size: 19px;
+    color: #bd7595;
+}
+
+
+/* =================================
+   SECCION MATHI
+================================= */
+
+#mathi {
+    background: linear-gradient(
+        145deg,
+        rgba(255, 240, 247, 0.97),
+        rgba(255, 250, 252, 0.96)
+    );
+    border: 2px solid #f3c5d8;
+    box-shadow: 0 8px 30px rgba(213, 137, 168, 0.20);
+}
+
+#mathi h2 {
+    color: #c16e91;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+#mathi h3 {
+    color: #d28ba7;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 21px;
+    margin: 15px 0;
+}
+
+#mathi .texto-mathi {
+    max-width: 480px;
+    margin: 18px auto;
+    color: #98677d;
+    line-height: 2;
+    white-space: pre-line;
+}
+
+.foto-mathi {
+    max-width: 430px;
+    margin: 25px auto;
+    padding: 10px;
+    background: white;
+    border: 1px solid #f4c5d7;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(190, 112, 146, 0.20);
+    transform: rotate(-1deg);
+}
+
+.foto-mathi img {
+    display: block;
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+#mathi .firma-carta {
+    font-size: 20px;
+    color: #c16e91;
+    margin-top: 25px;
+}
+
+
+/* =================================
+   MUSICA
+================================= */
+
+.reproductor-musica {
+    background: rgba(255, 235, 243, 0.95);
+    padding: 25px 15px;
+    border-radius: 20px;
+    margin-top: 25px;
+    border: 1px solid #efc1d3;
+    box-shadow: 0 5px 15px #d99ab533;
+}
+
+.portada-musica {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 20px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #f7b6ce, #e9d2e8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+    box-shadow: 0 5px 15px #00000020;
+}
+
+.reproductor-musica h3 {
+    color: #a65e7e;
+    letter-spacing: 2px;
+    margin: 10px 0;
+}
+
+.reproductor-musica p {
+    color: #b77a94;
+    margin: 8px 0;
+}
+
+#reproductorEspecial {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 15px auto 0;
+}
+
+.mensaje-musica {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 13px;
+}
+
+
+/* =================================
+   MENSAJE FINAL
+================================= */
+
+.frase-final {
+    color: #b77a94;
+    font-size: 14px;
+    margin-top: 28px;
+    line-height: 1.7;
+}
+
+.mensaje-final {
+    margin-top: 35px;
+    color: #b77a94;
+    font-family: Georgia, serif;
+    font-style: italic;
+    line-height: 2;
+}
+
+.firma {
+    position: relative;
+    text-align: center;
+    margin-top: 25px;
+    color: white;
+    font-size: 13px;
+    text-shadow: 0 2px 5px #333;
+}
+
+
+/* =================================
+   ANIMACIONES
+================================= */
+
+@keyframes latido {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.18);
+    }
+}
+
+@keyframes flotar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+
+/* =================================
+   CELULARES
+================================= */
+
+@media (max-width: 600px) {
+
+    .pagina-principal {
+        padding: 20px 10px 40px;
+    }
+
+    .contenido-principal {
+        width: 100%;
+        padding: 27px 15px;
+    }
+
+    .contenido-principal > h1 {
+        font-size: 28px;
+    }
+
+    .descripcion {
+        font-size: 15px;
+    }
+
+    .tarjeta-menu {
+        width: 125px;
+        min-height: 100px;
+    }
+
+    .seccion-recuerdos {
+        padding: 23px 13px;
+    }
+
+    .seccion-recuerdos h2 {
+        font-size: 23px;
+    }
+
+    .papel-carta {
+        padding: 17px;
+    }
+
+    .papel-carta p {
+        font-size: 14px;
+    }
+
+    .carrusel-fotos img {
+        flex-basis: 85%;
+        width: 85%;
+        height: 340px;
+    }
+
+    #mathi h2 {
+        font-size: 30px;
+    }
+
+    #mathi h3 {
+        font-size: 19px;
+    }
+
+    .foto-mathi {
+        max-width: 100%;
+    }
+
+    .foto-mathi img {
+        height: 300px;
+    }
+
+    .capa-fondo {
+        background-position: center;
+    }
+}

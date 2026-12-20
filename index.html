@@ -4,276 +4,282 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vuelve a tu Prime | Recolección de Llantas</title>
+
+    <title>Mi baile inolvidable ♡</title>
+
     <link rel="stylesheet" href="estilos.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body>
 
-    <div class="background-shapes">
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-    </div>
+    <!-- FONDO SNOOPY -->
+    <div class="capa-fondo"></div>
 
-    <header class="navbar">
-        <a href="#inicio" class="logo">
-            <i class="fa-solid fa-recycle"></i>
-            <span>VUELVE A TU <b>PRIME</b></span>
-        </a>
+    <!-- PANTALLA INICIAL -->
+    <section id="pantallaInicio" class="pantalla-inicio">
 
-        <nav>
-            <a href="#inicio">Inicio</a>
-            <a href="#servicio">Nuestro servicio</a>
-            <a href="#solicitud">Solicitar recojo</a>
-        </nav>
+        <div class="inicio-contenido">
 
-        <a href="#solicitud" class="nav-button">Solicitar ahora <i class="fa-solid fa-arrow-right"></i></a>
-    </header>
+            <h1>Mi baile inolvidable</h1>
 
-    <main>
+            <button id="corazon" class="corazon" aria-label="Comenzar">
+                ♥
+            </button>
 
-        <section class="hero" id="inicio">
-            <div class="hero-content">
-                <div class="tag">
-                    <i class="fa-solid fa-leaf"></i>
-                    UN FUTURO MÁS LIMPIO COMIENZA HOY
-                </div>
+            <p class="texto-inicio">Pulsa mi corazón ♡</p>
 
-                <h1>¡Tus llantas merecen una <span>segunda vida!</span></h1>
+        </div>
 
-                <p>
-                    No dejes que tus neumáticos usados se acumulen.
-                    Nosotros los recogemos y les damos una nueva oportunidad.
-                    ¡Tú solicitas, nosotros nos encargamos!
+    </section>
+
+
+    <!-- PAGINA PRINCIPAL -->
+    <main id="paginaPrincipal" class="pagina-principal oculto">
+
+        <div class="contenido-principal">
+
+            <p class="subtitulo">
+                ♡ UN PEQUEÑO MUNDO PARA NOSOTROS ♡
+            </p>
+
+            <h1>Extrañándote cada día que pasa</h1>
+
+            <p class="descripcion">
+                Cada día pidiéndole a Dios que nos vuelva a juntar. ♡
+            </p>
+
+            <div class="decoracion">♡ ✿ ♡ ✿ ♡</div>
+
+
+            <!-- GALERIA DE 10 FOTOGRAFIAS -->
+            <section id="nuestrasFotos"
+                     class="seccion-recuerdos galeria-principal">
+
+                <div class="icono-grande">📸</div>
+
+                <p class="etiqueta">
+                    NUESTROS MOMENTOS JUNTOS ♡
                 </p>
 
-                <div class="hero-buttons">
-                    <a href="#solicitud" class="main-button">
-                        Solicitar recolección <i class="fa-solid fa-truck"></i>
-                    </a>
-                    <a href="#servicio" class="secondary-button">Conocer el servicio</a>
-                </div>
+                <h2>Mis recuerdos favoritos contigo</h2>
 
-                <div class="hero-stats">
-                    <div>
-                        <strong><i class="fa-solid fa-recycle"></i></strong>
-                        <span>Reutilización</span>
-                    </div>
-                    <div>
-                        <strong><i class="fa-solid fa-earth-americas"></i></strong>
-                        <span>Menos contaminación</span>
-                    </div>
-                    <div>
-                        <strong><i class="fa-solid fa-truck-fast"></i></strong>
-                        <span>Recojo coordinado</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="hero-image">
-                <div class="image-circle">
-                    <i class="fa-solid fa-rotate"></i>
-                    <div class="tire-icon">
-                        <i class="fa-solid fa-gear"></i>
-                    </div>
-                </div>
-
-                <div class="floating-card card-one">
-                    <i class="fa-solid fa-leaf"></i>
-                    <div>
-                        <b>Segunda oportunidad</b>
-                        <small>Recicla tus neumáticos</small>
-                    </div>
-                </div>
-
-                <div class="floating-card card-two">
-                    <i class="fa-solid fa-truck"></i>
-                    <div>
-                        <b>¡Nosotros vamos!</b>
-                        <small>Coordinamos tu recojo</small>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="service-section" id="servicio">
-            <div class="section-heading">
-                <span>¿CÓMO FUNCIONA?</span>
-                <h2>Reciclar nunca fue tan fácil</h2>
-                <p>Solo necesitas seguir estos tres sencillos pasos.</p>
-            </div>
-
-            <div class="steps">
-                <div class="step-card">
-                    <div class="step-icon"><i class="fa-solid fa-clipboard-list"></i></div>
-                    <span class="step-number">01</span>
-                    <h3>Completa tus datos</h3>
-                    <p>Registra tu nombre, ubicación y cantidad de neumáticos.</p>
-                </div>
-
-                <div class="step-card">
-                    <div class="step-icon"><i class="fa-brands fa-whatsapp"></i></div>
-                    <span class="step-number">02</span>
-                    <h3>Confirma por WhatsApp</h3>
-                    <p>Recibirás un mensaje preparado con todos los detalles de tu solicitud.</p>
-                </div>
-
-                <div class="step-card">
-                    <div class="step-icon"><i class="fa-solid fa-truck-pickup"></i></div>
-                    <span class="step-number">03</span>
-                    <h3>Coordinamos el recojo</h3>
-                    <p>Nos comunicaremos contigo para coordinar la recolección.</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="form-section" id="solicitud">
-            <div class="form-intro">
-                <span class="form-tag"><i class="fa-solid fa-seedling"></i> ÚNETE AL CAMBIO</span>
-                <h2>¡Solicita tu <span>recolección!</span></h2>
-                <p>
-                    Completa el siguiente formulario y nosotros nos pondremos
-                    en contacto contigo para recoger tus neumáticos.
+                <p class="texto-galeria">
+                    Cada fotografía guarda un momento especial de nosotros. ❤️
                 </p>
 
-                <div class="form-benefit">
-                    <i class="fa-solid fa-circle-check"></i>
-                    Registro sencillo y rápido
-                </div>
-                <div class="form-benefit">
-                    <i class="fa-solid fa-circle-check"></i>
-                    Coordinación directa por WhatsApp
-                </div>
-                <div class="form-benefit">
-                    <i class="fa-solid fa-circle-check"></i>
-                    Ayudas a cuidar el medio ambiente
+                <div class="carrusel-fotos">
+
+                    <img src="fotos/foto1.jpg" alt="Nuestro recuerdo 1">
+                    <img src="fotos/foto2.jpg" alt="Nuestro recuerdo 2" loading="lazy">
+                    <img src="fotos/foto3.jpg" alt="Nuestro recuerdo 3" loading="lazy">
+                    <img src="fotos/foto4.jpg" alt="Nuestro recuerdo 4" loading="lazy">
+                    <img src="fotos/foto5.jpg" alt="Nuestro recuerdo 5" loading="lazy">
+                    <img src="fotos/foto6.jpg" alt="Nuestro recuerdo 6" loading="lazy">
+                    <img src="fotos/foto7.jpg" alt="Nuestro recuerdo 7" loading="lazy">
+                    <img src="fotos/foto8.jpg" alt="Nuestro recuerdo 8" loading="lazy">
+                    <img src="fotos/foto9.jpg" alt="Nuestro recuerdo 9" loading="lazy">
+                    <img src="fotos/foto10.jpg" alt="Nuestro recuerdo 10" loading="lazy">
+
                 </div>
 
-                <div class="eco-message">
-                    <i class="fa-solid fa-quote-left"></i>
-                    Una llanta menos contaminando, un paso más hacia un futuro mejor.
+                <p class="indicacion-deslizar">
+                    ♡ Desliza hacia los lados para ver nuestros recuerdos ♡
+                </p>
+
+            </section>
+
+
+            <!-- MENU DE NAVEGACION -->
+            <nav class="menu-recuerdos">
+
+                <a href="#nuestrasFotos" class="tarjeta-menu">
+                    <span class="icono-menu">📸</span>
+                    <span>Nuestros recuerdos</span>
+                </a>
+
+                <a href="#nuestraCarta" class="tarjeta-menu">
+                    <span class="icono-menu">💌</span>
+                    <span>Nuestra carta</span>
+                </a>
+
+                <a href="#mathi" class="tarjeta-menu">
+                    <span class="icono-menu">🌷</span>
+                    <span>MATHI ♡</span>
+                </a>
+
+                <a href="#nuestraMusica" class="tarjeta-menu">
+                    <span class="icono-menu">🎵</span>
+                    <span>Nuestra música</span>
+                </a>
+
+            </nav>
+
+
+            <p class="frase-final">
+                Aunque estemos lejos, siempre estás en mi corazón. ♡
+            </p>
+
+
+            <!-- CARTA -->
+            <section id="nuestraCarta" class="seccion-recuerdos">
+
+                <div class="icono-grande">💌</div>
+
+                <p class="etiqueta">
+                    UNA CARTITA DESDE MI CORAZÓN
+                </p>
+
+                <h2>tamo Jhadyra uwu ♡</h2>
+
+                <div class="papel-carta">
+
+                    <p>Mi gorda, primero quiero pedirte perdón por todos mis errores,
+por las veces que no supe hacer las cosas bien y por haberte lastimado.
+
+De verdad me arrepiento de muchas cosas y quisiera poder regresar
+el tiempo para hacerlas diferente.
+
+Te extraño demasiado Jhadyra, extraño hablar contigo, reírnos,
+molestarte y todos esos pequeños momentos que para mí significaban mucho.
+
+No te voy a pedir que regreses ahora ni quiero apresurarte,
+solo quiero que sepas que voy a respetar tu tiempo y que estaré aquí,
+esperándote el tiempo que sea necesario.
+
+Cada día le rezo a Dios para que nos vuelva a juntar,
+para que nos dé una oportunidad de hacer las cosas bien
+y podamos volver a estar juntos.
+
+Quiero cambiar, aprender de mis errores y demostrarte con hechos
+todo lo que siento por ti.
+
+No sé qué nos tenga preparado la vida, pero yo sigo teniendo
+la esperanza de volver a abrazarte, llamarte mi gorda
+y decirte cuánto te amo.
+
+Quiero que seas feliz y que nunca dudes de lo importante
+que eres para mí.
+
+Te amo mucho, Jhadyra, y mientras exista esa pequeña posibilidad
+de volver a encontrarnos, yo seguiré teniendo fe en nosotros. ♡</p>
+
                 </div>
+
+                <p class="firma-carta">
+                    Con todo mi amor, para ti, mi gorda. ❤️
+                </p>
+
+            </section>
+
+
+            <!-- NUEVA SECCION MATHI -->
+            <section id="mathi" class="seccion-recuerdos">
+
+                <div class="icono-grande">🌷</div>
+
+                <p class="etiqueta">
+                    UN SUEÑO QUE GUARDO EN MI CORAZÓN ♡
+                </p>
+
+                <h2>MATHI ♡</h2>
+
+                <h3>Tal vez en un futuro cercano...</h3>
+
+                <p class="texto-mathi">
+                    Quizás algún día la vida nos regale la oportunidad
+                    de cumplir este hermoso sueño juntos.
+
+                    Por ahora, lo guardo con mucho cariño en mi corazón.
+                    Espero que algún día podamos mirar atrás y sonreír
+                    al recordar todo lo que soñamos. ❤️
+                </p>
+
+                <div class="foto-mathi">
+
+                    <img src="fotos/mathi.jpg"
+                         alt="Un sueño para nuestro futuro">
+
+                </div>
+
+                <p class="firma-carta">
+                    Un sueño, una ilusión y una esperanza. ♡
+                </p>
+
+            </section>
+
+
+            <!-- MUSICA -->
+            <section id="nuestraMusica" class="seccion-recuerdos">
+
+                <div class="icono-grande">🎵</div>
+
+                <p class="etiqueta">
+                    UNA CANCIÓN QUE ME RECUERDA A TI
+                </p>
+
+                <h2>Baile Inolvidable ♡</h2>
+
+                <p class="nombre-artista">Bad Bunny</p>
+
+                <p class="texto-musica">
+                    Esta canción tiene un lugar especial
+                    en este pequeño mundo que hice para ti,
+                    mi gorda.
+                </p>
+
+                <div class="reproductor-musica">
+
+                    <div class="portada-musica">❤️🎶</div>
+
+                    <h3>BAILE INOLVIDABLE</h3>
+
+                    <p class="artista">Bad Bunny</p>
+
+                    <audio id="reproductorEspecial"
+                           controls
+                           preload="metadata">
+
+                        <source src="Nueva%20carpeta/baile-inolvidable.mp3.wav"
+                                type="audio/wav">
+
+                        Tu navegador no puede reproducir este audio.
+
+                    </audio>
+
+                    <p class="mensaje-musica">
+                        Cada canción me hace recordar algo de ti. ♡
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- MENSAJE FINAL -->
+            <div class="mensaje-final">
+
+                <p>La distancia no cambia lo que siento por ti. ❤️</p>
+
+                <p>
+                    Cada día tengo fe en que la vida nos vuelva a juntar.
+                </p>
+
+                <div class="decoracion">♡ ✿ ♡</div>
+
             </div>
 
-            <div class="form-container">
-                <div class="form-top">
-                    <div>
-                        <span>FORMULARIO DE REGISTRO</span>
-                        <h3>Datos de recolección</h3>
-                    </div>
-                    <div class="form-icon"><i class="fa-solid fa-truck-fast"></i></div>
-                </div>
+        </div>
 
-                <form id="recoleccionForm">
 
-                    <div class="progress-info">
-                        <span>Completa tu solicitud</span>
-                        <span id="progressText">0%</span>
-                    </div>
-                    <div class="progress-bar">
-                        <div id="progressFill"></div>
-                    </div>
-
-                    <div class="input-group">
-                        <label for="nombre"><i class="fa-solid fa-user"></i> Nombre completo</label>
-                        <input type="text" id="nombre" placeholder="Ej. Juan Pérez" required>
-                    </div>
-
-                    <div class="input-row">
-                        <div class="input-group">
-                            <label for="celular"><i class="fa-solid fa-phone"></i> Celular</label>
-                            <input type="tel" id="celular" placeholder="987654321" maxlength="9" pattern="[0-9]{9}" required>
-                        </div>
-
-                        <div class="input-group">
-                            <label for="tipo"><i class="fa-solid fa-shop"></i> Tipo de cliente</label>
-                            <select id="tipo" required>
-                                <option value="">Seleccionar</option>
-                                <option>Llantería</option>
-                                <option>Empresa</option>
-                                <option>Particular</option>
-                                <option>Otro</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <div class="input-group">
-                        <label for="distrito"><i class="fa-solid fa-location-dot"></i> Distrito</label>
-                        <select id="distrito" required>
-                            <option value="">Selecciona tu distrito</option>
-                            <option>San Jerónimo</option>
-                            <option>San Sebastián</option>
-                            <option>Santiago</option>
-                            <option>Wanchaq</option>
-                            <option>Cusco</option>
-                            <option>Otro distrito</option>
-                        </select>
-                    </div>
-
-                    <div class="input-group">
-                        <label for="direccion"><i class="fa-solid fa-map-pin"></i> Dirección exacta del recojo</label>
-                        <input type="text" id="direccion" placeholder="Ej. Av. La Cultura, referencia..." required>
-                    </div>
-
-                    <div class="input-row">
-                        <div class="input-group">
-                            <label for="cantidad"><i class="fa-solid fa-circle"></i> Cantidad de llantas</label>
-                            <input type="number" id="cantidad" min="1" placeholder="Ej. 15" required>
-                        </div>
-
-                        <div class="input-group">
-                            <label for="fecha"><i class="fa-solid fa-calendar"></i> Fecha preferida</label>
-                            <input type="date" id="fecha" required>
-                        </div>
-                    </div>
-
-                    <div class="input-group">
-                        <label for="observaciones"><i class="fa-solid fa-message"></i> Observaciones (opcional)</label>
-                        <textarea id="observaciones" rows="3" placeholder="¿Alguna referencia o detalle adicional?"></textarea>
-                    </div>
-
-                    <div class="privacy-note">
-                        <i class="fa-solid fa-shield-halved"></i>
-                        Tus datos se utilizarán para coordinar el servicio de recolección.
-                    </div>
-
-                    <button type="submit" class="submit-button">
-                        SOLICITAR RECOLECCIÓN
-                        <i class="fa-brands fa-whatsapp"></i>
-                    </button>
-
-                    <p class="form-footer">Al continuar, se abrirá WhatsApp para confirmar tu solicitud.</p>
-                </form>
-            </div>
-        </section>
-
-        <section class="final-banner">
-            <div>
-                <span>EL CAMBIO ESTÁ EN TUS MANOS</span>
-                <h2>No las abandones, ¡dales una segunda vida!</h2>
-                <p>Juntos podemos construir un entorno más limpio.</p>
-            </div>
-            <a href="#solicitud">Quiero reciclar <i class="fa-solid fa-arrow-up"></i></a>
-        </section>
+        <footer class="firma">
+            Made with love, para Jhadyra ♡
+        </footer>
 
     </main>
 
-    <footer>
-        <a href="#inicio" class="logo">
-            <i class="fa-solid fa-recycle"></i>
-            <span>VUELVE A TU <b>PRIME</b></span>
-        </a>
-        <p>© 2026 Vuelve a tu Prime | Por un futuro más sostenible.</p>
-    </footer>
 
-    <div class="toast" id="toast">
-        <i class="fa-solid fa-circle-check"></i>
-        <span>¡Solicitud preparada! Continuando a WhatsApp...</span>
-    </div>
-
+    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
+
 </body>
 </html>
